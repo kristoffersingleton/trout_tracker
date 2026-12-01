@@ -1,9 +1,28 @@
 {
-  "report_date": "2026-11-24",
+  "report_date": "2026-11-25",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-11-25",
+      "locations": [
+        {
+          "waterbody": "East Twin Lake",
+          "towns": [
+            "Salisbury"
+          ],
+          "management_type": "TML"
+        },
+        {
+          "waterbody": "Highland Lake",
+          "towns": [
+            "Winchester"
+          ],
+          "management_type": "TML"
+        }
+      ]
+    },
     {
       "date": "2026-11-24",
       "locations": [
@@ -405,13 +424,6 @@
     {
       "date": "2026-10-20",
       "locations": [
-        {
-          "waterbody": "East Twin Lake",
-          "towns": [
-            "Salisbury"
-          ],
-          "management_type": "TML"
-        },
         {
           "waterbody": "Great Hollow Lake at Wolfe Park",
           "towns": [
@@ -816,13 +828,6 @@
           "management_type": null
         },
         {
-          "waterbody": "Highland Lake",
-          "towns": [
-            "Winchester"
-          ],
-          "management_type": "TML"
-        },
-        {
           "waterbody": "Quinnipiac River",
           "towns": [
             "Meriden (Greenway Trail)"
@@ -1128,7 +1133,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-10-20"
+        "2026-11-25"
       ]
     },
     {
@@ -1239,7 +1244,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-10-01"
+        "2026-11-25"
       ]
     },
     {
