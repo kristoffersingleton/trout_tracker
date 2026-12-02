@@ -1,9 +1,36 @@
 {
-  "report_date": "2026-11-25",
+  "report_date": "2026-12-01",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-01",
+      "locations": [
+        {
+          "waterbody": "Shetucket River",
+          "towns": [
+            "Windham",
+            "Scotland",
+            "Sprague"
+          ],
+          "management_type": "TTA"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "locations": [
+        {
+          "waterbody": "Black Pond",
+          "towns": [
+            "Middlefield",
+            "Meriden"
+          ],
+          "management_type": null
+        }
+      ]
+    },
     {
       "date": "2026-11-25",
       "locations": [
@@ -79,19 +106,6 @@
             "Old Lyme"
           ],
           "management_type": "TML"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "locations": [
-        {
-          "waterbody": "Black Pond",
-          "towns": [
-            "Middlefield",
-            "Meriden"
-          ],
-          "management_type": null
         }
       ]
     },
@@ -205,15 +219,6 @@
             "Eastford"
           ],
           "management_type": null
-        },
-        {
-          "waterbody": "Shetucket River",
-          "towns": [
-            "Windham",
-            "Scotland",
-            "Sprague"
-          ],
-          "management_type": "TTA"
         }
       ]
     },
@@ -977,7 +982,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-11-13"
+        "2026-11-27"
       ]
     },
     {
@@ -1689,7 +1694,7 @@
       "management_type": "TTA",
       "stocked_dates": [
         "2026-10-09",
-        "2026-11-05"
+        "2026-12-01"
       ]
     },
     {
