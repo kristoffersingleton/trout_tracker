@@ -1,9 +1,65 @@
 {
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-02",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-02",
+      "locations": [
+        {
+          "waterbody": "Billings Lake",
+          "towns": [
+            "N. Stonington"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Long Pond",
+          "towns": [
+            "N. Stonington",
+            "Ledyard"
+          ],
+          "management_type": "TML"
+        },
+        {
+          "waterbody": "Naugatuck River",
+          "towns": [
+            "Harwinton",
+            "Litchfield"
+          ],
+          "management_type": "TMA"
+        },
+        {
+          "waterbody": "Naugatuck River (Lower)",
+          "towns": [
+            "Waterbury - Beacon Falls"
+          ],
+          "management_type": "TTA"
+        },
+        {
+          "waterbody": "Stillwater Pond",
+          "towns": [
+            "Torrington"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Tyler Lake",
+          "towns": [
+            "Goshen"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "West Side Pond",
+          "towns": [
+            "Goshen"
+          ],
+          "management_type": null
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "locations": [
@@ -59,14 +115,6 @@
             "Voluntown"
           ],
           "management_type": null
-        },
-        {
-          "waterbody": "Long Pond",
-          "towns": [
-            "N. Stonington",
-            "Ledyard"
-          ],
-          "management_type": "TML"
         }
       ]
     },
@@ -234,21 +282,6 @@
           "management_type": "WTMA 3"
         },
         {
-          "waterbody": "Naugatuck River",
-          "towns": [
-            "Harwinton",
-            "Litchfield"
-          ],
-          "management_type": "TMA"
-        },
-        {
-          "waterbody": "Naugatuck River (Lower)",
-          "towns": [
-            "Waterbury - Beacon Falls"
-          ],
-          "management_type": "TTA"
-        },
-        {
           "waterbody": "Wauregan Reservoir (Quinebaug Lake)",
           "towns": [
             "Killingly"
@@ -317,13 +350,6 @@
           "towns": [
             "Brooklyn",
             "Plainfield"
-          ],
-          "management_type": null
-        },
-        {
-          "waterbody": "Tyler Lake",
-          "towns": [
-            "Goshen"
           ],
           "management_type": null
         }
@@ -442,20 +468,6 @@
             "Fairfield"
           ],
           "management_type": "TMA"
-        },
-        {
-          "waterbody": "Stillwater Pond",
-          "towns": [
-            "Torrington"
-          ],
-          "management_type": null
-        },
-        {
-          "waterbody": "West Side Pond",
-          "towns": [
-            "Goshen"
-          ],
-          "management_type": null
         }
       ]
     },
@@ -964,6 +976,16 @@
       ]
     },
     {
+      "waterbody": "Billings Lake",
+      "towns": [
+        "N. Stonington"
+      ],
+      "management_type": null,
+      "stocked_dates": [
+        "2026-12-02"
+      ]
+    },
+    {
       "waterbody": "Blackledge River (Lower)",
       "towns": [
         "Hebron",
@@ -1314,7 +1336,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-11-24"
+        "2026-12-02"
       ]
     },
     {
@@ -1473,7 +1495,7 @@
       ],
       "management_type": "TMA",
       "stocked_dates": [
-        "2026-11-04"
+        "2026-12-02"
       ]
     },
     {
@@ -1483,7 +1505,7 @@
       ],
       "management_type": "TTA",
       "stocked_dates": [
-        "2026-11-04"
+        "2026-12-02"
       ]
     },
     {
@@ -1746,7 +1768,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-20"
+        "2026-12-02"
       ]
     },
     {
@@ -1777,7 +1799,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-30"
+        "2026-12-02"
       ]
     },
     {
@@ -1838,7 +1860,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-20"
+        "2026-12-02"
       ]
     },
     {
