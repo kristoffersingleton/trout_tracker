@@ -1,9 +1,63 @@
 {
-  "report_date": "2026-12-02",
+  "report_date": "2026-12-03",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-03",
+      "locations": [
+        {
+          "waterbody": "Bigelow Pond",
+          "towns": [
+            "Union"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Colony Park Pond",
+          "towns": [
+            "Ansonia"
+          ],
+          "management_type": "CFW"
+        },
+        {
+          "waterbody": "Great Hollow Lake at Wolfe Park",
+          "towns": [
+            "Monroe"
+          ],
+          "management_type": "Trout Park"
+        },
+        {
+          "waterbody": "Mashapaug Lake",
+          "towns": [
+            "Union"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Nells Rock Reservoir",
+          "towns": [
+            "Shelton"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Pickett's Pond",
+          "towns": [
+            "Derby"
+          ],
+          "management_type": "CFW"
+        },
+        {
+          "waterbody": "Wangumbaug Lake (Coventry Lake)",
+          "towns": [
+            "Coventry"
+          ],
+          "management_type": null
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "locations": [
@@ -456,13 +510,6 @@
       "date": "2026-10-20",
       "locations": [
         {
-          "waterbody": "Great Hollow Lake at Wolfe Park",
-          "towns": [
-            "Monroe"
-          ],
-          "management_type": "Trout Park"
-        },
-        {
           "waterbody": "Mill River",
           "towns": [
             "Fairfield"
@@ -524,25 +571,11 @@
           "management_type": null
         },
         {
-          "waterbody": "Colony Park Pond",
-          "towns": [
-            "Ansonia"
-          ],
-          "management_type": "CFW"
-        },
-        {
           "waterbody": "Pequonnock River (Trumbull Basin) - TTA\nPermit required for non-residents to park in Trumbull Town parks. Please\ncall 203-452-5060 to make an appt with the P&R Dept. A valid Fishing\nLicense, Vehicle Registration, and ID are required.",
           "towns": [
             "Trumbull"
           ],
           "management_type": null
-        },
-        {
-          "waterbody": "Pickett's Pond",
-          "towns": [
-            "Derby"
-          ],
-          "management_type": "CFW"
         },
         {
           "waterbody": "Quonnipaug Lake",
@@ -557,23 +590,9 @@
       "date": "2026-10-14",
       "locations": [
         {
-          "waterbody": "Bigelow Pond",
-          "towns": [
-            "Union"
-          ],
-          "management_type": null
-        },
-        {
           "waterbody": "Hewitt\u2019s Fly Pond (Gallup Pond)",
           "towns": [
             "N. Stonington"
-          ],
-          "management_type": null
-        },
-        {
-          "waterbody": "Mashapaug Lake",
-          "towns": [
-            "Union"
           ],
           "management_type": null
         },
@@ -730,13 +749,6 @@
           "towns": [
             "Litchfield",
             "Washington"
-          ],
-          "management_type": null
-        },
-        {
-          "waterbody": "Wangumbaug Lake (Coventry Lake)",
-          "towns": [
-            "Coventry"
           ],
           "management_type": null
         },
@@ -972,7 +984,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-14"
+        "2026-12-03"
       ]
     },
     {
@@ -1119,7 +1131,7 @@
       ],
       "management_type": "CFW",
       "stocked_dates": [
-        "2026-10-15"
+        "2026-12-03"
       ]
     },
     {
@@ -1228,7 +1240,7 @@
       ],
       "management_type": "Trout Park",
       "stocked_dates": [
-        "2026-10-20"
+        "2026-12-03"
       ]
     },
     {
@@ -1356,7 +1368,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-14"
+        "2026-12-03"
       ]
     },
     {
@@ -1509,6 +1521,16 @@
       ]
     },
     {
+      "waterbody": "Nells Rock Reservoir",
+      "towns": [
+        "Shelton"
+      ],
+      "management_type": null,
+      "stocked_dates": [
+        "2026-12-03"
+      ]
+    },
+    {
       "waterbody": "Pachaug River",
       "towns": [
         "Griswold",
@@ -1546,7 +1568,7 @@
       ],
       "management_type": "CFW",
       "stocked_dates": [
-        "2026-10-15"
+        "2026-12-03"
       ]
     },
     {
@@ -1819,7 +1841,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-07"
+        "2026-12-03"
       ]
     },
     {
