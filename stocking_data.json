@@ -1,9 +1,50 @@
 {
-  "report_date": "2026-12-03",
+  "report_date": "2026-12-04",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-04",
+      "locations": [
+        {
+          "waterbody": "Gardner Lake",
+          "towns": [
+            "Salem",
+            "Bozrah"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Higganum Reservoir",
+          "towns": [
+            "Haddam"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Horse Pond",
+          "towns": [
+            "Salem"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Millers Pond",
+          "towns": [
+            "Durham"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Uncas Lake",
+          "towns": [
+            "Lyme"
+          ],
+          "management_type": null
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "locations": [
@@ -694,14 +735,6 @@
           "management_type": null
         },
         {
-          "waterbody": "Gardner Lake",
-          "towns": [
-            "Salem",
-            "Bozrah"
-          ],
-          "management_type": null
-        },
-        {
           "waterbody": "Salmon Brook, E. Branch",
           "towns": [
             "Granby"
@@ -1230,7 +1263,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-08"
+        "2026-12-04"
       ]
     },
     {
@@ -1277,6 +1310,16 @@
       ]
     },
     {
+      "waterbody": "Higganum Reservoir",
+      "towns": [
+        "Haddam"
+      ],
+      "management_type": null,
+      "stocked_dates": [
+        "2026-12-04"
+      ]
+    },
+    {
       "waterbody": "Highland Lake",
       "towns": [
         "Winchester"
@@ -1294,6 +1337,16 @@
       "management_type": "TMA",
       "stocked_dates": [
         "2026-10-13"
+      ]
+    },
+    {
+      "waterbody": "Horse Pond",
+      "towns": [
+        "Salem"
+      ],
+      "management_type": null,
+      "stocked_dates": [
+        "2026-12-04"
       ]
     },
     {
@@ -1410,6 +1463,16 @@
       "management_type": "TMA",
       "stocked_dates": [
         "2026-10-13"
+      ]
+    },
+    {
+      "waterbody": "Millers Pond",
+      "towns": [
+        "Durham"
+      ],
+      "management_type": null,
+      "stocked_dates": [
+        "2026-12-04"
       ]
     },
     {
@@ -1822,6 +1885,16 @@
       "management_type": null,
       "stocked_dates": [
         "2026-12-02"
+      ]
+    },
+    {
+      "waterbody": "Uncas Lake",
+      "towns": [
+        "Lyme"
+      ],
+      "management_type": null,
+      "stocked_dates": [
+        "2026-12-04"
       ]
     },
     {
