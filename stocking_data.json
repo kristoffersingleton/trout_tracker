@@ -1,9 +1,23 @@
 {
-  "report_date": "2026-12-08",
+  "report_date": "2026-12-09",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-09",
+      "locations": [
+        {
+          "waterbody": "Shetucket River",
+          "towns": [
+            "Windham",
+            "Scotland",
+            "Sprague"
+          ],
+          "management_type": "TTA"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "locations": [
@@ -157,20 +171,6 @@
             "Goshen"
           ],
           "management_type": null
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "locations": [
-        {
-          "waterbody": "Shetucket River",
-          "towns": [
-            "Windham",
-            "Scotland",
-            "Sprague"
-          ],
-          "management_type": "TTA"
         }
       ]
     },
@@ -1806,7 +1806,7 @@
       "management_type": "TTA",
       "stocked_dates": [
         "2026-10-09",
-        "2026-12-01"
+        "2026-12-09"
       ]
     },
     {
