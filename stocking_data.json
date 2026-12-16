@@ -1,9 +1,48 @@
 {
-  "report_date": "2026-12-09",
+  "report_date": "2026-12-15",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-15",
+      "locations": [
+        {
+          "waterbody": "Beach Pond",
+          "towns": [
+            "Voluntown"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Cedar Lake",
+          "towns": [
+            "Chester"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Long Pond",
+          "towns": [
+            "N. Stonington",
+            "Ledyard"
+          ],
+          "management_type": "TML"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "locations": [
+        {
+          "waterbody": "Amos Lake",
+          "towns": [
+            "Preston"
+          ],
+          "management_type": "TML"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "locations": [
@@ -144,14 +183,6 @@
           "management_type": null
         },
         {
-          "waterbody": "Long Pond",
-          "towns": [
-            "N. Stonington",
-            "Ledyard"
-          ],
-          "management_type": "TML"
-        },
-        {
           "waterbody": "Stillwater Pond",
           "towns": [
             "Torrington"
@@ -203,18 +234,6 @@
             "Winchester"
           ],
           "management_type": "TML"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "locations": [
-        {
-          "waterbody": "Beach Pond",
-          "towns": [
-            "Voluntown"
-          ],
-          "management_type": null
         }
       ]
     },
@@ -610,13 +629,6 @@
       "date": "2026-10-15",
       "locations": [
         {
-          "waterbody": "Cedar Lake",
-          "towns": [
-            "Chester"
-          ],
-          "management_type": null
-        },
-        {
           "waterbody": "Pequonnock River (Trumbull Basin) - TTA\nPermit required for non-residents to park in Trumbull Town parks. Please\ncall 203-452-5060 to make an appt with the P&R Dept. A valid Fishing\nLicense, Vehicle Registration, and ID are required.",
           "towns": [
             "Trumbull"
@@ -725,13 +737,6 @@
     {
       "date": "2026-10-08",
       "locations": [
-        {
-          "waterbody": "Amos Lake",
-          "towns": [
-            "Preston"
-          ],
-          "management_type": "TML"
-        },
         {
           "waterbody": "Christensen\u2019s Pond",
           "towns": [
@@ -972,7 +977,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-10-08"
+        "2026-12-11"
       ]
     },
     {
@@ -1002,7 +1007,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-11-24"
+        "2026-12-15"
       ]
     },
     {
@@ -1129,7 +1134,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-10-15"
+        "2026-12-15"
       ]
     },
     {
@@ -1406,7 +1411,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-12-02"
+        "2026-12-15"
       ]
     },
     {
