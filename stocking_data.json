@@ -1,9 +1,29 @@
 {
-  "report_date": "2026-12-15",
+  "report_date": "2026-12-16",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-16",
+      "locations": [
+        {
+          "waterbody": "Highland Lake",
+          "towns": [
+            "Winchester"
+          ],
+          "management_type": "TML"
+        },
+        {
+          "waterbody": "West Hill Pond",
+          "towns": [
+            "Barkhamsted",
+            "New Hartford"
+          ],
+          "management_type": "TML"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "locations": [
@@ -227,13 +247,6 @@
             "Salisbury"
           ],
           "management_type": "TML"
-        },
-        {
-          "waterbody": "Highland Lake",
-          "towns": [
-            "Winchester"
-          ],
-          "management_type": "TML"
         }
       ]
     },
@@ -350,14 +363,6 @@
             "Vernon"
           ],
           "management_type": "Trout Park"
-        },
-        {
-          "waterbody": "West Hill Pond",
-          "towns": [
-            "Barkhamsted",
-            "New Hartford"
-          ],
-          "management_type": "TML"
         },
         {
           "waterbody": "Wharton Brook Pond",
@@ -1336,7 +1341,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-11-25"
+        "2026-12-16"
       ]
     },
     {
@@ -1955,7 +1960,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-11-10"
+        "2026-12-16"
       ]
     },
     {
