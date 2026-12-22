@@ -1,9 +1,70 @@
 {
-  "report_date": "2026-12-16",
+  "report_date": "2026-12-21",
   "source": "CT DEEP Fisheries Division Spring 2026",
   "season": "Spring 2026",
   "catch_and_release_until": "2026-04-11T06:00:00",
   "recently_stocked": [
+    {
+      "date": "2026-12-21",
+      "locations": [
+        {
+          "waterbody": "Crystal Lake",
+          "towns": [
+            "Ellington"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Mashapaug Lake",
+          "towns": [
+            "Union"
+          ],
+          "management_type": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "locations": [
+        {
+          "waterbody": "Black Pond",
+          "towns": [
+            "Middlefield",
+            "Meriden"
+          ],
+          "management_type": null
+        },
+        {
+          "waterbody": "Chatfield Hollow Pond (Schreeder Pond)",
+          "towns": [
+            "Killingworth"
+          ],
+          "management_type": "Trout Park"
+        },
+        {
+          "waterbody": "Mohegan Park Pond",
+          "towns": [
+            "Norwich"
+          ],
+          "management_type": "CFW"
+        },
+        {
+          "waterbody": "Quonnipaug Lake",
+          "towns": [
+            "Guilford"
+          ],
+          "management_type": "TML"
+        },
+        {
+          "waterbody": "Squantz Pond",
+          "towns": [
+            "New Fairfield",
+            "Sherman"
+          ],
+          "management_type": "TML"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "locations": [
@@ -163,13 +224,6 @@
           "management_type": "Trout Park"
         },
         {
-          "waterbody": "Mashapaug Lake",
-          "towns": [
-            "Union"
-          ],
-          "management_type": null
-        },
-        {
           "waterbody": "Nells Rock Reservoir",
           "towns": [
             "Shelton"
@@ -226,19 +280,6 @@
       ]
     },
     {
-      "date": "2026-11-27",
-      "locations": [
-        {
-          "waterbody": "Black Pond",
-          "towns": [
-            "Middlefield",
-            "Meriden"
-          ],
-          "management_type": null
-        }
-      ]
-    },
-    {
       "date": "2026-11-25",
       "locations": [
         {
@@ -265,13 +306,6 @@
     {
       "date": "2026-11-17",
       "locations": [
-        {
-          "waterbody": "Crystal Lake",
-          "towns": [
-            "Ellington"
-          ],
-          "management_type": null
-        },
         {
           "waterbody": "Lake Wintergreen",
           "towns": [
@@ -314,13 +348,6 @@
           "management_type": "Trout Park"
         },
         {
-          "waterbody": "Chatfield Hollow Pond (Schreeder Pond)",
-          "towns": [
-            "Killingworth"
-          ],
-          "management_type": "Trout Park"
-        },
-        {
           "waterbody": "Day Pond",
           "towns": [
             "Colchester"
@@ -335,27 +362,12 @@
           "management_type": "Trout Park"
         },
         {
-          "waterbody": "Mohegan Park Pond",
-          "towns": [
-            "Norwich"
-          ],
-          "management_type": "CFW"
-        },
-        {
           "waterbody": "Southford Falls Pond",
           "towns": [
             "Oxford",
             "Southbury"
           ],
           "management_type": "TP"
-        },
-        {
-          "waterbody": "Squantz Pond",
-          "towns": [
-            "New Fairfield",
-            "Sherman"
-          ],
-          "management_type": "TML"
         },
         {
           "waterbody": "Valley Falls Park Pond",
@@ -639,13 +651,6 @@
             "Trumbull"
           ],
           "management_type": null
-        },
-        {
-          "waterbody": "Quonnipaug Lake",
-          "towns": [
-            "Guilford"
-          ],
-          "management_type": "TML"
         }
       ]
     },
@@ -1064,7 +1069,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-11-27"
+        "2026-12-17"
       ]
     },
     {
@@ -1159,7 +1164,7 @@
       ],
       "management_type": "Trout Park",
       "stocked_dates": [
-        "2026-11-10"
+        "2026-12-17"
       ]
     },
     {
@@ -1189,7 +1194,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-11-17"
+        "2026-12-21"
       ]
     },
     {
@@ -1436,7 +1441,7 @@
       ],
       "management_type": null,
       "stocked_dates": [
-        "2026-12-03"
+        "2026-12-21"
       ]
     },
     {
@@ -1508,7 +1513,7 @@
       ],
       "management_type": "CFW",
       "stocked_dates": [
-        "2026-11-10"
+        "2026-12-17"
       ]
     },
     {
@@ -1700,7 +1705,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-10-15"
+        "2026-12-17"
       ]
     },
     {
@@ -1848,7 +1853,7 @@
       ],
       "management_type": "TML",
       "stocked_dates": [
-        "2026-11-10"
+        "2026-12-17"
       ]
     },
     {
